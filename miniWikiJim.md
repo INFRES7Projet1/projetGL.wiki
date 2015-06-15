@@ -1,4 +1,4 @@
-Welcome to the projetGL wiki!
+_Etant un gros noob qui découvre tous ces concepts je me suis fais un petit wiki, ça pourra peut être vous servir !_
 
 # JUnit
 framework pour dev et automatisation de tests unitaires (de non reg).
@@ -54,3 +54,8 @@ http://christopheducamp.com/2013/12/15/github-pour-nuls-partie-1/
 eGit -> http://www.eclipse.org/egit/
 m2 -> http://www.eclipse.org/m2e/
 
+
+# IHM ESCRIM Software 
+
+## Icone
+- http://www.flaticon.com/
