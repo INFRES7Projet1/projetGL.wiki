@@ -25,7 +25,7 @@ http://maven.apache.org/download.cgi
 ## Installation Maven :
  http://maven-guide-fr.erwan-alliaume.com/maven-guide-fr/site/reference/installation-sect-windows.html
 
-http://www-igm.univ-mlv.fr/~dr/XPOSE2004/maven/Maven_Intro.htm
+http://www-igm.univ-mlv.fr/~dr/XPOSE2004/maven/Maven_Intro.htm (linux) 
 
 http://blog.soat.fr/2011/06/maven-pour-les-nuls-les-archetypes/
 
